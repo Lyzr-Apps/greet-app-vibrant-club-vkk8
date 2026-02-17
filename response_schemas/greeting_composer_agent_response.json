@@ -1,0 +1,14 @@
+{
+  "agent_name": "Greeting Composer Agent",
+  "agent_id": "6994a2d721f769b4354d8d8e",
+  "description": "Generates personalized, creative greeting messages based on recipient name, occasion type, selected tone, and optional personal notes provided by the user. Crafts warm, context-appropriate text suitable for cards, messages, or emails.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "greeting": "string"
+  },
+  "example_response": {
+    "greeting": "The personalized greeting message"
+  }
+}

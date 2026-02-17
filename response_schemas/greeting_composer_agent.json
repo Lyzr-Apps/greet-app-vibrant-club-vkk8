@@ -1,0 +1,26 @@
+{
+  "agent_name": "Greeting Composer Agent",
+  "agent_id": "6994a2d721f769b4354d8d8e",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "greeting": {
+        "type": "string",
+        "description": "The personalized greeting message"
+      }
+    },
+    "required": ["greeting"]
+  },
+  "sample_response": {
+    "greeting": "Happy Birthday, Sarah! Your friendship has been one of the greatest gifts in my life — here's to another year of laughter, adventures, and memories we'll cherish forever."
+  },
+  "ui_mapping": {
+    "primary_display": "greeting",
+    "fields": [
+      {"key": "greeting", "label": "Greeting", "type": "text"}
+    ]
+  }
+}
